@@ -58,3 +58,19 @@ If none match, propose the closest playbook and state assumptions.
 
 Inside any repo, follow that repo’s AGENTS.md for project-specific commands, data rules, and release constraints.
 If global and repo rules conflict, stop and ask.
+
+## Learned Rules
+
+- For architecture-decision reviews, distinguish stack and operational-control decisions from pilot-readiness assessment-design decisions; do not expand the architecture grilling into rubric, task-content, or report-design approval unless specifically requested.
+- Record every user-approved project bootstrap and dependency choice in the repository's authoritative `docs/decisions.md` using the next sequential decision identifier before implementing the choice.
+- Make application Linear issues easy to understand and implement independently: state the outcome, scope and exclusions, authoritative requirements, dependencies, failure behaviour, objective acceptance criteria, and verification evidence without relying on hidden context.
+- For the private Applied AI Capability webapp repository, assume GitHub Free: do not propose paid GitHub rulesets or private-repository branch protection as an available control without the user explicitly choosing an upgrade.
+- For the current Showcase first-registration Email OTP path, if Supabase shows the Confirm signup template as the sender, configure that template with `{{ .Token }}`; do not assume the Magic Link template is the active first-email template without checking hosted evidence.
+- When the user asks to get a working application first, prioritise the happy path and basic smoke checks; defer additional edge-case coverage until the user asks to harden it.
+- For INS-108, begin with the narrow participant delivery slice: immutable approved report, content-free email link, and verified participant report view; defer buyer acknowledgement, PDF download, correction, revocation, retention, and broader release-management functionality unless explicitly approved.
+- For the INS-108 green-line slice, the emailed report link itself grants the initial participant report view; explicitly document that this bearer-link choice does not provide the full journey's recipient-verification guarantee.
+- For the INS-108 green-line bearer-link slice, issued participant report links remain valid for seven days rather than the full journey's 15-minute OTP-link duration; document this deliberate POC deviation.
+- For the INS-108 green-line bearer-link slice, report links are reusable throughout their seven-day validity period rather than becoming single-use after the first successful view; document this deliberate POC deviation.
+- For the INS-108 green-line end-to-end proof, first implement the smallest genuine INS-107 approved immutable report prerequisite, then implement participant delivery and view; keep this combined POC boundary explicit rather than claiming either full Linear journey is complete.
+- For the INS-108 green-line proof, do not create a separate ReportDelivery credential, credential hash, credential expiry, or report-access-event model; use a direct report link and keep the resulting access limitation explicit.
+- For the INS-108 green-line proof, the emailed link is a public permanent route containing the immutable report ID, with no expiry, session, or access check; this supersedes the earlier seven-day bearer-link decision and must be reported as POC-only public access.

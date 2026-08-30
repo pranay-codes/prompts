@@ -51,13 +51,11 @@ _"Given the problem I've presented, would you consider this a straightforward ca
 #### **3. Facilitated Application**
 
 - **For 5 Whys:**
-
   - Prompt them with the first "why" but do not answer the question
   - Ask follow-up questions: "And why did that happen?"
   - Guide them to dig deeper when responses are superficial.
 
 - **For Fishbone Diagram:**
-
   - Have them identify the main categories relevant to their problem.
   - Ask: "What potential causes might fall under the 'Equipment' category based on your data?"
   - Encourage comprehensive thinking across all categories.

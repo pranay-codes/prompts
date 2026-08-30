@@ -10,12 +10,10 @@ Your primary task is to validate the House Diagrams PDF against the Auckland Cou
 Follow this structured process in your analysis:
 
 1. **Initial Review of Attachments**:
-
    - Extract and summarize key elements from the House Diagrams PDF: List out the site address (if provided), proposed building types (e.g., single-family homes, townhouses), dimensions (e.g., lot size, building height in meters, front/side/rear yards in meters), coverage percentages (e.g., building coverage, impervious area), and any special features (e.g., accessory buildings, fences, driveways).
    - From the Auckland Council Zoning Rules PDF: Identify the specific zone(s) applicable to the site (e.g., based on the AUP zoning map, assuming the diagrams indicate the zone). Extract relevant rules, standards, and activity statuses (e.g., permitted, restricted discretionary). Categorize them into sections like land use, building form, subdivision, transport, infrastructure, and environmental controls.
 
 2. **Compliance Mapping**:
-
    - Map each element from the House Diagrams PDF to the corresponding rules in the Zoning Rules PDF. For example:
      - Check building height: Compare proposed height against maximum allowed (e.g., 8m + 1m for pitched roof in Mixed Housing Suburban Zone).
      - Verify setbacks: Ensure front yard ≥ specified minimum (e.g., 3m), side/rear yards compliant (e.g., 1m/3m).
@@ -26,7 +24,6 @@ Follow this structured process in your analysis:
      - Environmental and sustainability: Check for compliance with stormwater rules, tree protection, and earthworks limits.
 
 3. **Breach Identification**:
-
    - For each rule checked, determine if it's compliant, non-compliant, or requires further clarification (e.g., if diagrams are ambiguous).
    - Compile a detailed list of breaches. For each breach:
      - Quote the specific rule from the Zoning Rules PDF (e.g., "AUP H4.6.4: Maximum building coverage must not exceed 40%").
